@@ -1,6 +1,6 @@
 # Split Bill App 💸
 
-A simple React app that helps you split bills with friends — inspired by Jonas Schmedtmann’s *Eat-n-Split* project.
+A simple React app that helps you split bills with friends.
 
 ## 🧩 Features
 - View your friends and balances  
